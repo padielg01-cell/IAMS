@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background); --color-foreground: var(--foreground); --color-card: var(--card); --color-card-foreground: var(--card-foreground); --color-popover: var(--popover); --color-popover-foreground: var(--popover-foreground); --color-primary: var(--primary); --color-primary-foreground: var(--primary-foreground); --color-secondary: var(--secondary); --color-secondary-foreground: var(--secondary-foreground); --color-muted: var(--muted); --color-muted-foreground: var(--muted-foreground); --color-accent: var(--accent); --color-accent-foreground: var(--accent-foreground); --color-destructive: var(--destructive); --color-border: var(--border); --color-input: var(--input); --color-ring: var(--ring); --font-sans: var(--font-geist-sans), Arial, sans-serif; --font-mono: var(--font-geist-mono), monospace; --radius-lg: var(--radius);
+}
+:root { color-scheme: light; --background: #f7f8f5; --foreground: #17221b; --card: #ffffff; --card-foreground: #17221b; --popover: #ffffff; --popover-foreground: #17221b; --primary: #205b3a; --primary-foreground: #ffffff; --secondary: #edf2ed; --secondary-foreground: #254b35; --muted: #f0f2ee; --muted-foreground: #748078; --accent: #dfa92e; --accent-foreground: #17221b; --destructive: #b84b3e; --border: #e4e9e3; --input: #e4e9e3; --ring: #6c9c76; --radius: 0.8rem; }
+.dark { color-scheme: dark; --background: #111714; --foreground: #e9eee9; --card: #1a231e; --card-foreground: #e9eee9; --popover: #1a231e; --popover-foreground: #e9eee9; --primary: #7eb58a; --primary-foreground: #112016; --secondary: #253229; --secondary-foreground: #dce9de; --muted: #202a24; --muted-foreground: #9aa79d; --accent: #e1b548; --accent-foreground: #1a231e; --destructive: #db766a; --border: #2d3931; --input: #2d3931; --ring: #7eb58a; }
+* { @apply border-border; }
+body { @apply bg-background text-foreground font-sans; }
+button, input, select, textarea { font: inherit; }
+::selection { background: #dcebdc; color: #173d27; }
+@media print { body { background: white !important; color: #17221b !important; } aside, header, footer, button, input, select, textarea { display: none !important; } main { max-width: none !important; padding: 0 !important; } section, article { break-inside: avoid; box-shadow: none !important; } }
